@@ -9,12 +9,12 @@ export default function Resume() {
         experience, education, and certifications.
       </p>
       <a
-        href="https://drive.google.com/file/d/1gJTrV0Raa6FBZLcylTwFsdbUDbghbBva/view?usp=sharing"
-        target="_blank"
+        href="/resume.pdf"
+        download
         rel="noreferrer"
         className="inline-block rounded-md border border-green px-5 py-2.5 text-sm text-green transition-all hover:shadow-[0_0_25px_rgba(16,185,129,.15)]"
       >
-        → open resume
+        → download resume
       </a>
     </div>
   );
