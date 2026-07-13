@@ -211,6 +211,19 @@ a {
     border-color: var(--red) !important;
 }
 
+.resume-btn {
+    color: var(--green) !important;
+    border-color: var(--green) !important;
+    background: rgba(16, 185, 129, 0.05);
+}
+
+.resume-btn:hover {
+    color: var(--green) !important;
+    border-color: var(--green) !important;
+    box-shadow: var(--shadow-green) !important;
+    background: rgba(16, 185, 129, 0.1);
+}
+
 .hero-section {
     display: flex;
     flex-direction: column;

@@ -14,6 +14,9 @@ export default function Header() {
         <a href="/#contact" className="alert-nav">
           Contact
         </a>
+        <a href="/resume.pdf" download className="resume-btn">
+          Resume
+        </a>
       </nav>
     </header>
   );
